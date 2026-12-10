@@ -18,7 +18,7 @@ bin/testTableEntry: testTableEntry.cpp TableEntry.h
 	
 bin/testHashTable: Dict.h TableEntry.h HashTable.h testHashTable.cpp
 	mkdir -p bin
-	g++ -o testHashTable.cpp bin/testHashTable
+	g++ -o bin/testHashTable testHashTable.cpp
 
 clean:
 	rm -r *.o *.gch *.pch bin
