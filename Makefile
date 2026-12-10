@@ -20,5 +20,9 @@ bin/testHashTable: Dict.h TableEntry.h HashTable.h testHashTable.cpp
 	mkdir -p bin
 	g++ -o bin/testHashTable testHashTable.cpp
 
+bin/testBSTree: BSTree.h BSNode.h testBSTree.cpp
+	mkdir -p bin
+	g++ -o bin/testBSTree testBSTree.cpp
+
 clean:
 	rm -r *.o *.gch *.pch bin
