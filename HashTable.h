@@ -5,7 +5,7 @@
 #include <stdexcept>
 #include "Dict.h"
 #include "TableEntry.h"
-#include "../../P1/P1/src/ListLinked.h"
+#include "/home/alumno.upv.es/epormar1/W/PRA/P1/P1/src/ListLinked.h"
 
 template <typename V>
 class HashTable: public Dict<V> {
