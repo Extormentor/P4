@@ -24,5 +24,9 @@ bin/testBSTree: BSTree.h BSNode.h testBSTree.cpp
 	mkdir -p bin
 	g++ -o bin/testBSTree testBSTree.cpp
 
+bin/testBSTreeDict: BSTree.h BSNode.h BSTreeDict.h testBSTreeDict.cpp
+	mkdir -p bin
+	g++ -o bin/testBSTreeDict testBSTreeDict.cpp
+
 clean:
 	rm -r *.o *.gch *.pch bin
