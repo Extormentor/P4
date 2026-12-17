@@ -57,7 +57,11 @@ class BSTree {
                     n->left = remove_max(n->left);
                 } else {
                     BSNode<T>* aux = n;
-                    n = (n->left != nullptr) ? n->left : n->right;
+                    if (n->left != nullptr) {
+             		   n = n->left;
+            	    } else {
+                	   n = n->right;
+            	    }
                     delete aux;
                 }
             }
